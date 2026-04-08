@@ -1,0 +1,434 @@
+/* ============================================================
+   Resume Templates — Styles for Modern, Professional, Creative
+   ============================================================ */
+
+/* ---- Shared Preview Container ---- */
+.resume-preview {
+  background: white;
+  color: #1a1a1a;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+  min-height: 800px;
+}
+
+.resume-preview h1,
+.resume-preview h2,
+.resume-preview h3,
+.resume-preview h4,
+.resume-preview p,
+.resume-preview span,
+.resume-preview li,
+.resume-preview a {
+  color: inherit;
+  -webkit-text-fill-color: initial;
+  background: none;
+  -webkit-background-clip: initial;
+  background-clip: initial;
+}
+
+/* ==============================
+   TEMPLATE 1: MODERN
+   Clean, minimal, accent sidebar
+   ============================== */
+.template-modern {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 800px;
+}
+
+.template-modern .resume-sidebar {
+  background: linear-gradient(180deg, #1a1a2e, #16213e);
+  color: white;
+  padding: 2rem 1.5rem;
+}
+
+.template-modern .resume-sidebar h1 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-bottom: 0.25rem;
+  color: white;
+  line-height: 1.3;
+}
+
+.template-modern .resume-sidebar .subtitle {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 1.5rem;
+}
+
+.template-modern .resume-sidebar .section-title {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #6366f1;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  margin-top: 1.5rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid rgba(99, 102, 241, 0.3);
+}
+
+.template-modern .resume-sidebar .contact-item {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  word-break: break-word;
+}
+
+.template-modern .resume-sidebar .contact-item i {
+  color: #6366f1;
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.template-modern .resume-sidebar .skill-list {
+  list-style: none;
+  padding: 0;
+}
+
+.template-modern .resume-sidebar .skill-list li {
+  font-size: 0.8rem;
+  padding: 4px 0;
+  color: rgba(255, 255, 255, 0.85);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.template-modern .resume-main {
+  padding: 2rem;
+}
+
+.template-modern .resume-main .section-title {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #6366f1;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid #6366f1;
+}
+
+.template-modern .resume-main .section-title:first-child {
+  margin-top: 0;
+}
+
+.template-modern .resume-main .entry {
+  margin-bottom: 1rem;
+}
+
+.template-modern .resume-main .entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.template-modern .resume-main .entry-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #1a1a2e;
+}
+
+.template-modern .resume-main .entry-date {
+  font-size: 0.8rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.template-modern .resume-main .entry-subtitle {
+  font-size: 0.85rem;
+  color: #4b5563;
+  font-style: italic;
+}
+
+.template-modern .resume-main .entry-description {
+  font-size: 0.85rem;
+  color: #374151;
+  line-height: 1.6;
+  margin-top: 0.25rem;
+}
+
+.template-modern .resume-main .summary-text {
+  font-size: 0.9rem;
+  color: #374151;
+  line-height: 1.7;
+}
+
+/* ==============================
+   TEMPLATE 2: PROFESSIONAL
+   Traditional, formal layout
+   ============================== */
+.template-professional {
+  padding: 2.5rem;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.template-professional .resume-header-pro {
+  text-align: center;
+  padding-bottom: 1rem;
+  border-bottom: 3px solid #1a1a1a;
+  margin-bottom: 1.5rem;
+}
+
+.template-professional .resume-header-pro h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.template-professional .resume-header-pro .contact-line {
+  font-size: 0.85rem;
+  color: #555;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.template-professional .resume-header-pro .contact-line span {
+  color: #555;
+}
+
+.template-professional .section-title-pro {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #1a1a1a;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1.5px solid #1a1a1a;
+}
+
+.template-professional .entry {
+  margin-bottom: 1rem;
+}
+
+.template-professional .entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.template-professional .entry-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #1a1a1a;
+}
+
+.template-professional .entry-date {
+  font-size: 0.8rem;
+  color: #666;
+  font-style: italic;
+}
+
+.template-professional .entry-subtitle {
+  font-size: 0.85rem;
+  color: #555;
+  font-style: italic;
+}
+
+.template-professional .entry-description {
+  font-size: 0.85rem;
+  color: #333;
+  line-height: 1.7;
+  margin-top: 0.2rem;
+}
+
+.template-professional .summary-text {
+  font-size: 0.9rem;
+  color: #333;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.template-professional .skills-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.template-professional .skills-inline span {
+  background: #f3f4f6;
+  padding: 3px 12px;
+  border-radius: 3px;
+  font-size: 0.8rem;
+  color: #1a1a1a;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ==============================
+   TEMPLATE 3: CREATIVE
+   Bold, colorful, icon-based
+   ============================== */
+.template-creative {
+  min-height: 800px;
+}
+
+.template-creative .creative-header {
+  background: linear-gradient(135deg, #6366f1, #ec4899);
+  padding: 2.5rem 2rem;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.template-creative .creative-header::before {
+  content: '';
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  top: -150px;
+  right: -50px;
+}
+
+.template-creative .creative-header h1 {
+  font-size: 2rem;
+  font-weight: 900;
+  color: white;
+  margin-bottom: 0.25rem;
+  position: relative;
+}
+
+.template-creative .creative-header .tagline {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 300;
+  position: relative;
+}
+
+.template-creative .creative-header .contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.9);
+  position: relative;
+}
+
+.template-creative .creative-header .contact-row span {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.template-creative .creative-header .contact-row i {
+  margin-right: 4px;
+}
+
+.template-creative .creative-body {
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.template-creative .creative-section {
+  margin-bottom: 1rem;
+}
+
+.template-creative .creative-section-title {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 800;
+  color: #6366f1;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.template-creative .creative-section-title i {
+  font-size: 1rem;
+}
+
+.template-creative .creative-section-title::after {
+  content: '';
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(to right, #6366f1, transparent);
+}
+
+.template-creative .entry {
+  margin-bottom: 0.75rem;
+  padding-left: 1rem;
+  border-left: 3px solid #e0e7ff;
+}
+
+.template-creative .entry-title {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #1a1a2e;
+}
+
+.template-creative .entry-date {
+  font-size: 0.75rem;
+  color: #6366f1;
+  font-weight: 600;
+}
+
+.template-creative .entry-subtitle {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.template-creative .entry-description {
+  font-size: 0.8rem;
+  color: #374151;
+  line-height: 1.6;
+  margin-top: 0.15rem;
+}
+
+.template-creative .summary-text {
+  font-size: 0.85rem;
+  color: #374151;
+  line-height: 1.7;
+}
+
+.template-creative .skill-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.template-creative .skill-badges span {
+  background: linear-gradient(135deg, #e0e7ff, #ede9fe);
+  color: #4338ca;
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.template-creative .creative-full-width {
+  grid-column: 1 / -1;
+}
+
+/* ---- Print Styles ---- */
+@media print {
+  body {
+    background: white;
+  }
+
+  .resume-preview {
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}

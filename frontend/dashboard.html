@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage your resumes — create, edit, delete, and download your professional resumes.">
+  <title>Dashboard — Smart Resume Builder</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+  <!-- =============== NAVBAR =============== -->
+  <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="dashboardNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="/dashboard.html">
+        <i class="fas fa-file-alt"></i> Smart Resume Builder
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" style="border-color: var(--border-color);">
+        <i class="fas fa-bars" style="color: var(--text-secondary);"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navContent">
+        <ul class="navbar-nav ms-auto align-items-center gap-2">
+          <li class="nav-item">
+            <a class="nav-link active" href="/dashboard.html" id="navDashboard">
+              <i class="fas fa-tachometer-alt"></i> Dashboard
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/profile.html" id="navProfile">
+              <i class="fas fa-user"></i> <span id="userName">User</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <button class="theme-toggle" onclick="toggleTheme()" id="themeToggleBtn">
+              <i class="fas fa-moon"></i> Dark
+            </button>
+          </li>
+          <li class="nav-item">
+            <button class="btn-danger-custom" onclick="logout()" id="logoutBtn" style="font-size: 0.85rem;">
+              <i class="fas fa-sign-out-alt"></i> Logout
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =============== DASHBOARD CONTENT =============== -->
+  <div class="dashboard-container">
+    <div class="container">
+      <!-- Header -->
+      <div class="dashboard-header">
+        <div>
+          <h1>My Resumes</h1>
+          <p style="color: var(--text-muted); margin: 0;">Manage and create your professional resumes</p>
+        </div>
+        <button class="btn-gradient" onclick="createNewResume()" id="createNewResumeBtn">
+          <i class="fas fa-plus"></i> Create New Resume
+        </button>
+      </div>
+
+      <!-- Resume Grid -->
+      <div class="row" id="resumeGrid">
+        <!-- Resume cards will be loaded here dynamically -->
+      </div>
+
+      <!-- Empty State -->
+      <div class="empty-state glass-card" id="emptyState" style="display: none;">
+        <i class="fas fa-folder-open"></i>
+        <h3>No Resumes Yet</h3>
+        <p>Create your first resume and start your journey to landing your dream job!</p>
+        <button class="btn-gradient" onclick="createNewResume()" id="emptyCreateBtn">
+          <i class="fas fa-plus"></i> Create Your First Resume
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/theme.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

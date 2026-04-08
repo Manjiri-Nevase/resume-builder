@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Smart Resume Builder — Create stunning, professional resumes in minutes. Choose from multiple templates, customize themes, and download as PDF.">
+  <title>Smart Resume Builder — Create Professional Resumes</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+  <!-- =============== HERO SECTION =============== -->
+  <section class="hero-section" id="heroSection">
+    <div class="hero-content">
+      <h1 class="hero-title">
+        Build Your <span>Dream Resume</span> in Minutes
+      </h1>
+      <p class="hero-subtitle">
+        Create stunning, ATS-friendly resumes with our intuitive builder. Choose from beautiful templates, 
+        customize every detail, and download in PDF — all for free.
+      </p>
+      <div class="d-flex gap-3 justify-content-center flex-wrap">
+        <a href="/signup.html" class="btn-gradient" id="heroGetStarted">
+          <i class="fas fa-rocket"></i> Get Started Free
+        </a>
+        <a href="/login.html" class="btn-outline-custom" id="heroLogin">
+          <i class="fas fa-sign-in-alt"></i> Login
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== FEATURES SECTION =============== -->
+  <section class="features-section" id="featuresSection">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 style="font-weight: 800; font-size: 2.2rem; color: var(--text-primary);">
+          Everything You Need to <span class="text-gradient">Land Your Dream Job</span>
+        </h2>
+        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 600px; margin: 1rem auto;">
+          Powerful features designed to make resume building effortless and enjoyable.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Feature 1 -->
+        <div class="col-md-4">
+          <div class="feature-card" id="featureTemplates">
+            <div class="feature-icon">
+              <i class="fas fa-palette"></i>
+            </div>
+            <h3>Beautiful Templates</h3>
+            <p>Choose from Modern, Professional, and Creative templates. Each designed to make your resume stand out.</p>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="col-md-4">
+          <div class="feature-card" id="featureLivePreview">
+            <div class="feature-icon">
+              <i class="fas fa-eye"></i>
+            </div>
+            <h3>Live Preview</h3>
+            <p>See your resume update in real-time as you type. What you see is exactly what you get.</p>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="col-md-4">
+          <div class="feature-card" id="featurePDF">
+            <div class="feature-icon">
+              <i class="fas fa-file-pdf"></i>
+            </div>
+            <h3>PDF Download</h3>
+            <p>Download your finished resume as a high-quality PDF, ready to send to employers.</p>
+          </div>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="col-md-4">
+          <div class="feature-card" id="featureDarkMode">
+            <div class="feature-icon">
+              <i class="fas fa-moon"></i>
+            </div>
+            <h3>Dark Mode</h3>
+            <p>Switch between light and dark themes for comfortable building, day or night.</p>
+          </div>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="col-md-4">
+          <div class="feature-card" id="featureAutoSave">
+            <div class="feature-icon">
+              <i class="fas fa-save"></i>
+            </div>
+            <h3>Auto-Save</h3>
+            <p>Never lose your work. Your resume is automatically saved every 30 seconds.</p>
+          </div>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="col-md-4">
+          <div class="feature-card" id="featureSecure">
+            <div class="feature-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Secure & Private</h3>
+            <p>Your data is encrypted and securely stored. Only you can access your resumes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== CTA SECTION =============== -->
+  <section style="padding: 5rem 0; background: var(--gradient-hero); text-align: center;">
+    <div class="container">
+      <h2 style="font-weight: 800; font-size: 2rem; color: white; margin-bottom: 1rem;">
+        Ready to Build Your Resume?
+      </h2>
+      <p style="color: rgba(255,255,255,0.7); margin-bottom: 2rem; font-size: 1.1rem;">
+        Join thousands of job seekers who've created winning resumes with Smart Resume Builder.
+      </p>
+      <a href="/signup.html" class="btn-gradient" id="ctaGetStarted" style="font-size: 1.1rem; padding: 14px 40px;">
+        <i class="fas fa-rocket"></i> Create Your Resume Now
+      </a>
+    </div>
+  </section>
+
+  <!-- =============== FOOTER =============== -->
+  <footer style="padding: 2rem 0; background: var(--bg-secondary); text-align: center; border-top: 1px solid var(--border-color);">
+    <p style="color: var(--text-muted); margin: 0;">
+      &copy; 2024 Smart Resume Builder. Built with <i class="fas fa-heart" style="color: var(--accent-tertiary);"></i>
+    </p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/theme.js"></script>
+  <script>
+    // If user is logged in, redirect hero buttons to dashboard
+    document.addEventListener('DOMContentLoaded', () => {
+      if (isLoggedIn()) {
+        document.getElementById('heroGetStarted').href = '/dashboard.html';
+        document.getElementById('heroGetStarted').innerHTML = '<i class="fas fa-tachometer-alt"></i> Go to Dashboard';
+        document.getElementById('heroLogin').style.display = 'none';
+        document.getElementById('ctaGetStarted').href = '/dashboard.html';
+        document.getElementById('ctaGetStarted').innerHTML = '<i class="fas fa-tachometer-alt"></i> Go to Dashboard';
+      }
+    });
+  </script>
+</body>
+</html>
